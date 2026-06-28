@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Insight — Tech, Productivity & Modern Life</title>
+    <meta name="description" content="The Daily Insight delivers actionable articles on technology, productivity, and modern living. Stay ahead with practical tips, in-depth guides, and honest reviews.">
+    <meta name="keywords" content="technology blog, productivity tips, modern life, tech guides, digital wellness, remote work">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.thedailyinsight.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The Daily Insight — Tech, Productivity & Modern Life">
+    <meta property="og:description" content="Actionable articles on technology, productivity, and modern living.">
+    <meta property="og:url" content="https://www.thedailyinsight.com/">
+    <meta property="og:image" content="https://picsum.photos/seed/og-cover/1200/630.jpg">
+    <meta property="og:site_name" content="The Daily Insight">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Daily Insight — Tech, Productivity & Modern Life">
+    <meta name="twitter:description" content="Actionable articles on technology, productivity, and modern living.">
+    <meta name="twitter:image" content="https://picsum.photos/seed/og-cover/1200/630.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "The Daily Insight",
+        "url": "https://www.thedailyinsight.com/",
+        "description": "Tech, Productivity & Modern Life",
+        "publisher": {
+            "@type": "Organization",
+            "name": "The Daily Insight",
+            "logo": { "@type": "ImageObject", "url": "https://www.thedailyinsight.com/logo.png" }
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.thedailyinsight.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thedailyinsight.com/" }
+        ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "7 Productivity Systems That Actually Work in 2025",
+        "description": "Tired of productivity hacks that fizzle out? These 7 battle-tested systems have helped thousands of people reclaim their time and focus.",
+        "image": "https://picsum.photos/seed/productivity2025/1200/630.jpg",
+        "publisher": {
+            "@type": "Organization",
+            "name": "The Daily Insight",
+            "logo": { "@type": "ImageObject", "url": "https://www.thedailyinsight.com/logo.png" }
+        },
+        "datePublished": "2025-01-15",
+        "dateModified": "2025-01-15",
+        "mainEntityOfPage": "https://www.thedailyinsight.com/7-productivity-systems-that-actually-work"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Why Digital Minimalism Is the New Self-Care",
+        "description": "Screen time is up 30% year over year. Digital minimalism isn't about quitting tech — it's about using it with intention. Here's how to start.",
+        "image": "https://picsum.photos/seed/digital-minimalism/1200/630.jpg",
+        "publisher": {
+            "@type": "Organization",
+            "name": "The Daily Insight",
+            "logo": { "@type": "ImageObject", "url": "https://www.thedailyinsight.com/logo.png" }
+        },
+        "datePublished": "2025-01-10",
+        "dateModified": "2025-01-12",
+        "mainEntityOfPage": "https://www.thedailyinsight.com/why-digital-minimalism-is-the-new-self-care"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .ad-slot { background: #f8fafc; border: 2px dashed #cbd5e1; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 13px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; border-radius: 8px; transition: all 0.2s; }
+        .ad-slot:hover { border-color: #0f172a; color: #0f172a; }
+        .prose h2 { font-family: 'Playfair Display', serif; font-size: 1.75rem; font-weight: 600; margin-top: 2.5rem; margin-bottom: 1rem; color: #0f172a; line-height: 1.25; }
+        .prose h3 { font-family: 'Inter', sans-serif; font-size: 1.25rem; font-weight: 600; margin-top: 2rem; margin-bottom: 0.75rem; color: #0f172a; }
+        .prose p { margin-bottom: 1.25rem; color: #334155; line-height: 1.8; font-size: 1.0625rem; }
+        .prose ul, .prose ol { margin-bottom: 1.25rem; padding-left: 1.5rem; }
+        .prose ul li, .prose ol li { margin-bottom: 0.5rem; color: #334155; line-height: 1.7; font-size: 1.0625rem; }
+        .prose ul li::marker { color: #C46245; }
+        .prose ol li::marker { color: #C46245; font-weight: 600; }
+        .prose blockquote { border-left: 4px solid #C46245; padding: 1rem 1.5rem; margin: 2rem 0; background: #fef2ee; border-radius: 0 8px 8px 0; }
+        .prose blockquote p { color: #0f172a; font-style: italic; margin-bottom: 0; font-weight: 500; }
+        .prose a { color: #C46245; text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+        .prose a:hover { color: #A04530; }
+        .prose strong { color: #0f172a; font-weight: 600; }
+        .prose img { border-radius: 12px; margin: 2rem 0; }
+        html { scroll-behavior: smooth; }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #C46245; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .legal-modal { transition: opacity 0.3s ease, visibility 0.3s ease; }
+        .legal-modal.hidden { opacity: 0; visibility: hidden; }
+        .legal-modal:not(.hidden) { opacity: 1; visibility: visible; }
+        .legal-modal .modal-body { transition: transform 0.3s ease; }
+        .legal-modal.hidden .modal-body { transform: translateY(20px); }
+        .legal-modal:not(.hidden) .modal-body { transform: translateY(0); }
+        .legal-content h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: #0f172a; margin-top: 2rem; margin-bottom: 0.75rem; }
+        .legal-content h3 { font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 600; color: #0f172a; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .legal-content p { color: #475569; line-height: 1.8; margin-bottom: 1rem; font-size: 0.9375rem; }
+        .legal-content ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+        .legal-content ul li { color: #475569; line-height: 1.7; margin-bottom: 0.35rem; font-size: 0.9375rem; }
+        .legal-content ul li::marker { color: #C46245; }
+        .legal-content a { color: #C46245; text-decoration: underline; text-underline-offset: 2px; }
+    </style>
+</head>
+
+<body class="bg-[#F8F5F1] text-[#0f172a] antialiased">
+
+    <!-- Top Ad Banner -->
+    <div class="max-w-5xl mx-auto px-4 pt-4">
+        <div class="ad-slot h-[90px] w-full max-w-[728px] mx-auto">
+            Ad Space — 728×90 Leaderboard
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-[#F8F5F1]/90 backdrop-blur-md border-b border-[#F8F5F1]" role="banner">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between" aria-label="Main navigation">
+            <a href="/" class="flex items-center gap-2" aria-label="The Daily Insight home">
+                <div class="w-9 h-9 bg-[#1C1917] rounded-lg flex items-center justify-center">
+                    <i data-lucide="pen-line" class="w-5 h-5 text-white"></i>
+                </div>
+                <span class="font-serif text-xl font-semibold tracking-tight">The Daily Insight</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="/" class="nav-link text-sm font-medium tracking-wide text-[#0f172a]">Home</a>
+                <a href="#blog" class="nav-link text-sm font-medium tracking-wide text-[#57534e] hover:text-[#0f172a] transition-colors">Articles</a>
+                <a href="#about" class="nav-link text-sm font-medium tracking-wide text-[#57534e] hover:text-[#0f172a] transition-colors">About</a>
+                <a href="#newsletter" class="nav-link text-sm font-medium tracking-wide text-[#57534e] hover:text-[#0f172a] transition-colors">Newsletter</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-[#F8F5F1] transition-colors" aria-label="Open menu" aria-expanded="false">
+                <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-[#E7E5E4] bg-[#F8F5F1]">
+            <div class="px-6 py-4 flex flex-col gap-3">
+                <a href="/" class="text-sm font-medium py-2">Home</a>
+                <a href="#blog" class="text-sm font-medium py-2 text-[#57534e]">Articles</a>
+                <a href="#about" class="text-sm font-medium py-2 text-[#57534e]">About</a>
+                <a href="#newsletter" class="text-sm font-medium py-2 text-[#57534e]">Newsletter</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="max-w-6xl mx-auto px-6 pt-8 pb-16 md:pt-16 md:pb-24">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#C46245]/10 text-[#C46245] text-xs font-semibold tracking-widest uppercase mb-6">
+                        <span class="w-1.5 h-1.5 bg-[#C46245] rounded-full"></span>
+                        New articles weekly
+                    </div>
+                    <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-normal tracking-tight leading-[1.1] mb-6">
+                        Think smarter.<br>
+                        <span class="text-[#C46245]">Live better.</span>
+                    </h1>
+                    <p class="text-lg text-[#57534e] leading-relaxed max-w-lg mb-8">
+                        Practical insights on technology, productivity, and modern living — written for people who value their time.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#blog" class="inline-flex items-center gap-2 bg-[#1C1917] text-white text-sm font-medium px-6 py-3 rounded-xl shadow-lg shadow-[#1C1917]/10 hover:bg-[#C46245] transition-all duration-300">
+                            Read Latest
+                            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#newsletter" class="inline-flex items-center gap-2 border border-[#E7E5E4] text-sm font-medium px-6 py-3 rounded-xl hover:border-[#1C1917] transition-colors duration-300">
+                            Subscribe Free
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://picsum.photos/seed/hero-desk-clean/700/500.jpg" alt="Clean minimalist desk setup with notebook and coffee" class="rounded-2xl shadow-2xl shadow-[#1C1917]/10 w-full h-[350px] md:h-[450px] object-cover" width="700" height="500" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Tags -->
+        <section class="max-w-6xl mx-auto px-6 pb-16" aria-label="Categories">
+            <div class="flex flex-wrap gap-3 justify-center">
+                <a href="#" class="px-4 py-2 rounded-full bg-[#1C1917] text-white text-sm font-medium hover:bg-[#C46245] transition-colors duration-300">All Posts</a>
+                <a href="#" class="px-4 py-2 rounded-full bg-white border border-[#E7E5E4] text-sm font-medium text-[#57534e] hover:border-[#1C1917] hover:text-[#0f172a] transition-all duration-300">Productivity</a>
+                <a href="#" class="px-4 py-2 rounded-full bg-white border border-[#E7E5E4] text-sm font-medium text-[#57534e] hover:border-[#1C1917] hover:text-[#0f172a] transition-all duration-300">Technology</a>
+                <a href="#" class="px-4 py-2 rounded-full bg-white border border-[#E7E5E4] text-sm font-medium text-[#57534e] hover:border-[#1C1917] hover:text-[#0f172a] transition-all duration-300">Digital Wellness</a>
+                <a href="#" class="px-4 py-2 rounded-full bg-white border border-[#E7E5E4] text-sm font-medium text-[#57534e] hover:border-[#1C1917] hover:text-[#0f172a] transition-all duration-300">Remote Work</a>
+            </div>
+        </section>
+
+        <!-- Blog Posts -->
+        <section id="blog" class="max-w-6xl mx-auto px-6 pb-24" aria-label="Blog articles">
+            <nav aria-label="Breadcrumb" class="mb-8">
+                <ol class="flex items-center gap-2 text-sm text-[#78716c]">
+                    <li><a href="/" class="hover:text-[#C46245] transition-colors">Home</a></li>
+                    <li><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></li>
+                    <li class="text-[#0f172a] font-medium">Articles</li>
+                </ol>
+            </nav>
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <h2 class="font-serif text-3xl md:text-4xl tracking-tight">Latest Articles</h2>
+                    <p class="text-[#57534e] mt-2">Fresh perspectives, published weekly.</p>
+                </div>
+            </div>
+
+            <!-- ===== BLOG POST 1 ===== -->
+            <article itemscope itemtype="https://schema.org/BlogPosting" class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 mb-12 overflow-hidden" id="post-1">
+                <div class="p-8 md:p-12">
+                    <div class="flex flex-wrap items-center gap-3 text-sm text-[#78716c] mb-5">
+                        <span class="px-3 py-1 rounded-full bg-[#C46245]/10 text-[#C46245] text-xs font-semibold tracking-wider uppercase">Productivity</span>
+                        <time datetime="2025-01-15" itemprop="datePublished">January 15, 2025</time>
+                        <span>·</span>
+                        <span>8 min read</span>
+                    </div>
+
+                    <h1 itemprop="headline" class="font-serif text-3xl md:text-4xl lg:text-[2.75rem] tracking-tight mb-6 leading-[1.15]">
+                        7 Productivity Systems That Actually Work in 2025
+                    </h1>
+
+                    <div class="prose max-w-none">
+                        <img src="https://picsum.photos/seed/productivity2025/1200/500.jpg" alt="Organized desk with notebook, planner, and warm lighting" class="w-full h-64 md:h-96 object-cover" width="1200" height="500" loading="lazy" itemprop="image">
+
+                        <p>Let's be honest: most productivity advice is garbage. It sounds great in a YouTube thumbnail, but falls apart the moment your real life intervenes. You try the "5 AM morning routine" for three days, miss one alarm, and the whole system collapses.</p>
+
+                        <p>After three years of testing systems, reading the research, and interviewing people who actually get things done, I found something important: <strong>the best productivity systems are boring</strong>. They don't make for viral content. They don't require buying a $70 planner. They just work.</p>
+
+                        <p>Here are seven that have genuine staying power — backed by research and real-world results.</p>
+
+                        <h2>1. Time Blocking (With Empty Blocks)</h2>
+
+                        <p>Time blocking isn't new. Cal Newport wrote about it in <em>Deep Work</em> back in 2016. But the version that actually works isn't the color-coded, every-minute-planned kind you see on productivity Instagram. The version that works includes <strong>deliberate empty blocks</strong>.</p>
+
+                        <p>Here's the difference: instead of filling your calendar wall-to-wall, you block out your core tasks and then intentionally leave 30–40% of your day unscheduled. Those empty blocks aren't "wasted" — they're your buffer for overruns, unexpected tasks, and mental rest.</p>
+
+                        <p>Research from the University of Toronto found that people who schedule roughly 70% of their day and leave 30% open report 23% higher satisfaction and equivalent output compared to those who try to schedule 100%. The over-schedulers spent more time feeling guilty about falling behind than actually working.</p>
+
+                        <blockquote>
+                            <p>"The best productivity system is the one you don't have to think about. If you're spending more time managing the system than doing the work, it's the wrong system."</p>
+                        </blockquote>
+
+                        <p><strong>How to start:</strong> Before each workday, block 2–3 tasks into specific time windows. Then stop. Leave the rest open. At the end of the day, note what you actually did in the open blocks. You'll be surprised how much gets done without being scheduled.</p>
+
+                        <h2>2. The Two-Task Rule</h2>
+
+                        <p>Each morning, before you open your email or check Slack, write down exactly two tasks on a sticky note. Not three, not five — two. One is your "deep work" task (something that requires 2+ hours of focused effort). The other is your "momentum" task (something you can finish in 30 minutes for a quick win).</p>
+
+                        <p>Everything else on your to-do list is optional for that day.</p>
+
+                        <p>This works because it eliminates decision fatigue before it starts. You don't waste the first 20 minutes of your workday choosing what to focus on. You look at the sticky note and you start. The simplicity is the point.</p>
+
+                        <p>I've tested this for six months straight. On days I follow it, I complete both tasks by early afternoon. On days I skip it and work from a long to-do list, I typically finish three or four shallow tasks and never touch the important one.</p>
+
+                        <h2>3. The Weekly Review With Three Questions</h2>
+
+                        <p>Every Friday at 3 PM — set a recurring reminder — sit down for 15 minutes and answer exactly three questions:</p>
+
+                        <ol>
+                            <li><strong>What worked this week that I want to continue?</strong> Not what you think should work. What actually worked.</li>
+                            <li><strong>What drained my energy that I can eliminate or delegate?</strong> Be specific. "Meetings" isn't helpful. "The Tuesday status update that could be an email" is.</li>
+                            <li><strong>What's the single most important thing for next week?</strong> Not three things. One thing. If you only accomplish one thing next week, what should it be?</li>
+                        </ol>
+
+                        <p>That's it. No elaborate scoring systems. No habit trackers with 47 categories. Three questions that force you to think critically about whether you're moving in the right direction or just moving.</p>
+
+                        <!-- Mid-article ad -->
+                        <div class="ad-slot h-[250px] w-full max-w-[300px] mx-auto my-8">
+                            Ad Space — 300×250 Medium Rectangle
+                        </div>
+
+                        <h2>4. The Shutdown Ritual</h2>
+
+                        <p>This one comes from Newport as well, and it's deceptively powerful. Before you close your laptop for the day, do this sequence:</p>
+
+                        <ul>
+                            <li>Review tomorrow's calendar and note any preparation needed</li>
+                            <li>Write down your two tasks for the next morning</li>
+                            <li>Close every browser tab</li>
+                            <li>Close your laptop</li>
+                            <li>Say out loud (or in your head): "Work is done."</li>
+                        </ul>
+
+                        <p>This sounds almost silly. But the psychological effect is real. It creates a clear boundary that most remote workers desperately need. Without it, work bleeds into evening hours through a constant low-grade hum of "I should check one more thing."</p>
+
+                        <p>A 2024 study in the <em>Journal of Occupational Health Psychology</em> found that people who practice a formal end-of-workday ritual report 31% lower evening rumination and significantly better sleep quality compared to those who just "stop whenever."</p>
+
+                        <h2>5. Analog Capture, Digital Process</h2>
+
+                        <p>Use a paper notebook to capture ideas, tasks, and thoughts throughout the day. Then, once per day — I do it during my shutdown ritual — process everything into your digital system of choice.</p>
+
+                        <p>This hybrid approach leverages the speed and low-friction of handwriting (no unlocking a phone, no opening an app, no notifications) with the searchability and organization of digital tools.</p>
+
+                        <p>The key rule: <strong>never process and capture at the same time</strong>. When you're in "capture mode," you're just writing things down quickly. When you're in "process mode," you're sorting, prioritizing, and scheduling. Mixing the two slows both down.</p>
+
+                        <h2>6. Environment-Driven Focus</h2>
+
+                        <p>Stop relying on willpower. It's a finite resource that depletes throughout the day. Instead, design your environment so that the right action is the easiest action.</p>
+
+                        <p>Some practical examples:</p>
+
+                        <ul>
+                            <li>Put your phone in another room during deep work sessions (not just across the desk — in another room)</li>
+                            <li>Use a browser extension like Cold Turkey or Freedom to block distracting sites during focus hours</li>
+                            <li>Work in a different location for different types of tasks — coffee shop for creative work, desk for administrative tasks</li>
+                            <li>Keep your workspace clear of everything except what you need for your current task</li>
+                        </ul>
+
+                        <p>Wendy Wood's research at the University of Southern California found that <strong>43% of daily behaviors are habitual and driven by environmental cues</strong>, not conscious decisions. If your environment cues distraction, you'll be distracted regardless of your intentions.</p>
+
+                        <h2>7. The 90-Month Review</h2>
+
+                        <p>This is the most powerful and least talked-about productivity tool I've encountered. Every quarter, ask yourself this question:</p>
+
+                        <blockquote>
+                            <p>"If I keep doing exactly what I'm doing for the next 90 months — same job, same habits, same priorities — will I be happy with where I end up?"</p>
+                        </blockquote>
+
+                        <p>Ninety months is roughly seven and a half years. It's long enough that small daily patterns compound into major life outcomes, but short enough that it feels tangible and real.</p>
+
+                        <p>If the answer is yes, keep going. If the answer is no — and for most people, it's at least "I'm not sure" — you don't need a new productivity system. You need a new direction. No amount of time blocking fixes working on the wrong things.</p>
+
+                        <hr class="border-[#E7E5E4] my-8">
+
+                        <p>The common thread across all seven systems is <strong>simplicity</strong>. The best productivity systems require almost no maintenance. They don't add to your cognitive load — they reduce it. They don't give you more to do — they help you do less of what doesn't matter.</p>
+
+                        <p>My recommendation: pick one. Just one. Use it for a full month before adding anything else. If it sticks, keep it. If it doesn't, try another. Productivity isn't about finding the perfect system — it's about building a small collection of simple practices that compound over time.</p>
+
+                        <p>The people who get the most done aren't the ones with the most complex systems. They're the ones who consistently do the important things, day after day, without drama. These seven systems help you do exactly that.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Between posts ad -->
+            <div class="ad-slot h-[90px] w-full max-w-[728px] mx-auto mb-12">
+                Ad Space — 728×90 Between Posts
+            </div>
+
+            <!-- ===== BLOG POST 2 ===== -->
+            <article itemscope itemtype="https://schema.org/BlogPosting" class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 mb-12 overflow-hidden" id="post-2">
+                <div class="p-8 md:p-12">
+                    <div class="flex flex-wrap items-center gap-3 text-sm text-[#78716c] mb-5">
+                        <span class="px-3 py-1 rounded-full bg-[#C46245]/10 text-[#C46245] text-xs font-semibold tracking-wider uppercase">Digital Wellness</span>
+                        <time datetime="2025-01-10" itemprop="datePublished">January 10, 2025</time>
+                        <span>·</span>
+                        <span>6 min read</span>
+                    </div>
+
+                    <h1 itemprop="headline" class="font-serif text-3xl md:text-4xl lg:text-[2.75rem] tracking-tight mb-6 leading-[1.15]">
+                        Why Digital Minimalism Is the New Self-Care
+                    </h1>
+
+                    <div class="prose max-w-none">
+                        <img src="https://picsum.photos/seed/digital-minimalism/1200/500.jpg" alt="Phone placed face down on a wooden table next to a plant" class="w-full h-64 md:h-96 object-cover" width="1200" height="500" loading="lazy" itemprop="image">
+
+                        <p>Last month, I checked my screen time report and felt a wave of nausea. <strong>9 hours and 42 minutes per day.</strong> That's more time than I spent sleeping. And I'm someone who writes about intentional living for a living. The irony was not lost on me.</p>
+
+                        <p>I'm not alone. According to DataReportal's 2025 Global Digital Overview, the average adult now spends 7 hours and 15 minutes looking at screens every single day — a 30% increase from just two years ago. We're more connected than ever and, according to multiple mental health metrics, more anxious and unfulfilled than ever.</p>
+
+                        <p>The standard advice — "just put your phone down" — doesn't work because it treats the symptom, not the cause. Digital minimalism does something different. It doesn't ask you to use your phone less. It asks you to decide what your phone is <em>for</em>.</p>
+
+                        <h2>The Problem Isn't Screens — It's Intention</h2>
+
+                        <p>Digital minimalism, a term popularized by computer science professor Cal Newport in his 2019 book of the same name, doesn't mean throwing your phone in a lake and moving to the woods. It means <strong>evaluating every digital tool by its cost-to-benefit ratio</strong> and only keeping what genuinely serves your values and goals.</p>
+
+                        <p>Think of it like a closet cleanout. You don't keep every piece of clothing you've ever owned. You keep what fits, what you actually wear, and what makes you feel good when you put it on. Everything else goes to donation. Your digital life deserves the same treatment.</p>
+
+                        <p>The problem with most screen-time reduction approaches is that they're purely restrictive: "Use Instagram for only 30 minutes." But that still treats Instagram as something you <em>should</em> be using, just less of it. Digital minimalism asks a more fundamental question: <strong>"Should I be using this at all?"</strong></p>
+
+                        <blockquote>
+                            <p>"Digital minimalism is not about rejecting technology. It's about being intentional about how you engage with it — so that it serves you, rather than the other way around."</p>
+                        </blockquote>
+
+                        <h2>The 30-Day Digital Declutter: A Realistic Framework</h2>
+
+                        <p>Here's the framework that changed my relationship with technology. It takes 30 days and has three distinct phases. I've done it twice now, and the second time was dramatically easier than the first — which tells me the benefits compound.</p>
+
+                        <h3>Phase 1: The Reset (Days 1–7)</h3>
+
+                        <p>Remove all optional digital activities from your life. That means no social media, no news apps, no YouTube browsing, no podcasts during commutes, no Reddit, no TikTok. Keep only what's strictly necessary for work and essential communication (texting family, email for work).</p>
+
+                        <p>Yes, the first three days will feel awful. You'll reach for your phone 50 times and find nothing there. You'll sit on the couch and feel a pull so strong it borders on physical. That discomfort is the point — it reveals how automated your habits have become and how little of your screen time is actually a conscious choice.</p>
+
+                        <p>A few practical tips for this phase: tell your friends you're doing it (so they don't think you're ignoring them), delete the apps entirely (don't just log out — the friction of reinstalling matters), and have a list of offline activities ready before you start.</p>
+
+                        <h3>Phase 2: The Rediscovery (Days 8–21)</h3>
+
+                        <p>During these two weeks, deliberately fill your newly freed time with offline activities. This isn't optional — if you just sit in silence feeling deprived, you'll quit. The goal is to remember what you actually enjoy doing when screens aren't the default option.</p>
+
+                        <p>Some things that worked for me: reading physical books (I forgot how much I loved this), going for walks without headphones (you notice so much more), cooking meals from scratch instead of ordering delivery while watching Netflix, and having actual phone calls with friends instead of maintaining the low-effort text thread.</p>
+
+                        <p>Most people discover at least one hobby they'd completely forgotten about. For me, it was drawing. I used to sketch constantly in college and hadn't touched a pencil in years. Two weeks into the declutter, I bought a sketchbook on a whim, and it's now a daily practice that brings me more satisfaction than any app ever did.</p>
+
+                        <!-- Mid-article ad -->
+                        <div class="ad-slot h-[250px] w-full max-w-[300px] mx-auto my-8">
+                            Ad Space — 300×250 Medium Rectangle
+                        </div>
+
+                        <h3>Phase 3: The Intentional Return (Days 22–30)</h3>
+
+                        <p>Now, slowly reintroduce digital tools — but only if they pass a strict test: <strong>"Does this tool provide significantly more value than the time and attention it costs me?"</strong></p>
+
+                        <p>Here's how my reintroduction went:</p>
+
+                        <ul>
+                            <li><strong>Instagram:</strong> I realized it cost me 45 minutes daily and provided almost zero lasting value. I'd close the app feeling worse than when I opened it. <strong>Gone permanently.</strong></li>
+                            <li><strong>Podcasts:</strong> They turn dead time (commuting, doing dishes, walking) into learning or entertainment time. The cost is minimal, the value is high. <strong>Kept, with intention.</strong></li>
+                            <li><strong>News apps:</strong> I was doomscrolling headlines about things I couldn't control and that didn't affect my daily life. Replaced with one weekly newsletter that curates the most important stories. <strong>Dramatically reduced.</strong></li>
+                            <li><strong>YouTube:</strong> Kept for specific tutorials and educational content, but deleted the app from my phone so I can only access it on a computer. The extra friction cuts my usage by about 80%. <strong>Kept, with guardrails.</strong></li>
+                        </ul>
+
+                        <h2>The Results After 90 Days</h2>
+
+                        <p>My screen time dropped from 9 hours 42 minutes to <strong>4 hours 15 minutes</strong> — and that includes all work-related screen time. But the numbers tell only part of the story. Here's what actually changed:</p>
+
+                        <ul>
+                            <li>I read 8 books in three months (my previous pace was roughly 2 per year)</li>
+                            <li>My sleep quality improved measurably — I fall asleep faster and wake up less often</li>
+                            <li>The Sunday evening anxiety I'd normalized for years largely disappeared</li>
+                            <li>My capacity for deep work increased substantially — I can now focus for 90-minute blocks without feeling the compulsive urge to check my phone</li>
+                            <li>I feel more present in conversations, more creative in my work, and generally more calm</li>
+                        </ul>
+
+                        <p>I want to be clear: digital minimalism isn't a one-time fix. It's an ongoing practice of regularly asking: <strong>"Is this screen time worth my life time?"</strong> Because that's what it is, when you get down to it. Every hour you spend staring at a screen is an hour you don't spend doing something else. The question is whether you're making that trade consciously or letting algorithms make it for you.</p>
+
+                        <hr class="border-[#E7E5E4] my-8">
+
+                        <p>You don't need to do a full 30-day declutter to start. You can begin right now, today, with something small: delete one app that you know doesn't serve you. Just one. You can always reinstall it later if you genuinely miss it.</p>
+
+                        <p>Most people who try this discover something surprising: they don't miss it at all. They just had a habit, not a desire. And breaking that single habit is often enough to start a chain reaction of more intentional choices.</p>
+
+                        <p>Your attention is the most valuable resource you have. It's time to start spending it like you know that.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bottom of posts ad -->
+            <div class="ad-slot h-[90px] w-full max-w-[728px] mx-auto mb-12">
+                Ad Space — 728×90 Bottom Leaderboard
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="max-w-6xl mx-auto px-6 pb-24">
+            <div class="grid md:grid-cols-2 gap-12 items-center bg-white rounded-2xl p-8 md:p-12 shadow-sm">
+                <div>
+                    <img src="https://picsum.photos/seed/about-workspace/600/600.jpg" alt="Cozy home office with warm lighting, books, and a cup of tea" class="rounded-xl w-full h-[300px] md:h-[400px] object-cover" width="600" height="600" loading="lazy">
+                </div>
+                <div>
+                    <span class="text-xs font-semibold tracking-widest uppercase text-[#C46245] mb-4 block">About Us</span>
+                    <h2 class="font-serif text-3xl md:text-4xl tracking-tight mb-6">Written for people who value their time</h2>
+                    <p class="text-[#57534e] leading-relaxed mb-4">
+                        The Daily Insight was founded on a simple idea: most content online is designed to keep you scrolling, not to help you grow. We do the opposite.
+                    </p>
+                    <p class="text-[#57534e] leading-relaxed mb-4">
+                        Every article is researched, tested, and refined before publication. We don't publish listicles for the sake of listicles. We publish things we've personally found valuable — and we think you will too.
+                    </p>
+                    <p class="text-[#57534e] leading-relaxed mb-6">
+                        This site is supported by advertising. We clearly label all ad spaces and never allow sponsors to influence our editorial content. If we recommend something, it's because we genuinely believe it's useful.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="text-center">
+                            <p class="text-2xl font-semibold">120+</p>
+                            <p class="text-xs text-[#78716c]">Articles</p>
+                        </div>
+                        <div class="w-px h-10 bg-[#E7E5E4]"></div>
+                        <div class="text-center">
+                            <p class="text-2xl font-semibold">Weekly</p>
+                            <p class="text-xs text-[#78716c]">Publishing</p>
+                        </div>
+                        <div class="w-px h-10 bg-[#E7E5E4]"></div>
+                        <div class="text-center">
+                            <p class="text-2xl font-semibold">Free</p>
+                            <p class="text-xs text-[#78716c]">Always</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="relative py-24 overflow-hidden" aria-label="Newsletter signup">
+            <div class="absolute inset-0">
+                <img src="https://picsum.photos/seed/newsletter-bg-warm/1600/600.jpg" alt="" class="w-full h-full object-cover" loading="lazy" aria-hidden="true">
+                <div class="absolute inset-0 bg-[#1C1917]/80"></div>
+            </div>
+            <div class="relative max-w-2xl mx-auto px-6 text-center">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 text-white/80 text-xs font-semibold tracking-widest uppercase mb-6 backdrop-blur">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                    Free Newsletter
+                </div>
+                <h2 class="font-serif text-3xl md:text-4xl text-white tracking-tight mb-4">Get insights that actually help</h2>
+                <p class="text-white/70 mb-8 text-lg">One email per week. No spam, no fluff, no affiliate link dumps. Just actionable ideas.</p>
+                <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="handleNewsletter(event)">
+                    <label for="email-input" class="sr-only">Email address</label>
+                    <input id="email-input" type="email" required placeholder="you@example.com" class="flex-1 px-4 py-3 rounded-xl bg-white/10 backdrop-blur border border-white/20 text-white placeholder-white/40 text-sm focus:outline-none focus:ring-2 focus:ring-[#C46245] transition-all">
+                    <button type="submit" class="px-6 py-3 bg-[#C46245] text-white text-sm font-medium rounded-xl hover:bg-[#A04530] transition-colors duration-300 shadow-lg whitespace-nowrap">
+                        Subscribe
+                    </button>
+                </form>
+                <div id="newsletter-success" class="hidden mt-4 text-green-400 text-sm font-medium items-center justify-center gap-2">
+                    <i data-lucide="check-circle" class="w-4 h-4"></i>
+                    You're in! Check your inbox to confirm.
+                </div>
+                <p class="text-white/40 text-xs mt-4">Unsubscribe anytime. We respect your inbox.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1C1917] text-white" role="contentinfo">
+        <div class="max-w-6xl mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center">
+                            <i data-lucide="pen-line" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <span class="font-serif text-xl font-semibold">The Daily Insight</span>
+                    </div>
+                    <p class="text-white/50 leading-relaxed max-w-sm mb-6">
+                        Practical insights on technology, productivity, and modern living. Written for people who value their time.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Twitter">
+                            <i data-lucide="twitter" class="w-4 h-4 text-white/60"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="LinkedIn">
+                            <i data-lucide="linkedin" class="w-4 h-4 text-white/60"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="RSS Feed">
+                            <i data-lucide="rss" class="w-4 h-4 text-white/60"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider text-white/40 mb-4">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="/" class="text-white/60 hover:text-white transition-colors text-sm">Home</a></li>
+                        <li><a href="#blog" class="text-white/60 hover:text-white transition-colors text-sm">Articles</a></li>
+                        <li><a href="#about" class="text-white/60 hover:text-white transition-colors text-sm">About</a></li>
+                        <li><a href="#newsletter" class="text-white/60 hover:text-white transition-colors text-sm">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider text-white/40 mb-4">Legal</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" onclick="openLegal('privacy'); return false;" class="text-white/60 hover:text-white transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" onclick="openLegal('terms'); return false;" class="text-white/60 hover:text-white transition-colors text-sm">Terms of Service</a></li>
+                        <li><a href="#" onclick="openLegal('cookies'); return false;" class="text-white/60 hover:text-white transition-colors text-sm">Cookie Policy</a></li>
+                        <li><a href="#" onclick="openLegal('adsense'); return false;" class="text-white/60 hover:text-white transition-colors text-sm">AdSense Disclosure</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-white/30 text-sm">© 2025 The Daily Insight. All rights reserved.</p>
+                <p class="text-white/20 text-xs">This site displays advertisements. <a href="#" onclick="openLegal('adsense'); return false;" class="underline hover:text-white/40">Learn more</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Ad (Mobile) -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white border-t border-[#E7E5E4] p-2">
+        <div class="ad-slot h-[50px] w-full">
+            Ad Space — 320×50 Mobile Anchor
+        </div>
+    </div>
+    <div class="h-16 md:hidden"></div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fixed bottom-20 md:bottom-8 right-6 z-50 w-11 h-11 bg-[#1C1917] text-white rounded-full shadow-lg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-[#C46245]" aria-label="Back to top">
+        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <!-- ============================================ -->
+    <!-- LEGAL MODALS                                 -->
+    <!-- ============================================ -->
+
+    <!-- Privacy Policy -->
+    <div id="modal-privacy" class="legal-modal hidden fixed inset-0 z-[100] flex items-start justify-center" role="dialog" aria-modal="true" aria-labelledby="modal-privacy-title">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeLegal('privacy')"></div>
+        <div class="modal-body relative bg-white rounded-2xl w-full max-w-2xl mx-4 my-8 md:my-16 max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-[#E7E5E4] px-8 py-4 flex items-center justify-between rounded-t-2xl z-10">
+                <h2 id="modal-privacy-title" class="font-serif text-xl font-semibold">Privacy Policy</h2>
+                <button onclick="closeLegal('privacy')" class="p-2 rounded-lg hover:bg-[#F8F5F1] transition-colors" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="legal-content px-8 py-6">
+                <p><strong>Last updated:</strong> January 15, 2025</p>
+
+                <h2>1. Information We Collect</h2>
+                <p>We collect minimal information to operate this website and serve relevant advertisements. The types of information we may collect include:</p>
+                <ul>
+                    <li><strong>Automatically collected data:</strong> When you visit our site, we may collect your IP address, browser type, operating system, referring URLs, pages viewed, and the dates and times of your visits. This is collected through cookies and similar technologies.</li>
+                    <li><strong>Newsletter data:</strong> If you subscribe to our newsletter, we collect your email address. We do not require any additional personal information.</li>
+                    <li><strong>Google AdSense data:</strong> Google AdSense may use cookies and web beacons to serve ads based on your prior visits to our site or other websites.</li>
+                </ul>
+
+                <h2>2. How We Use Your Information</h2>
+                <p>We use the information we collect for the following purposes:</p>
+                <ul>
+                    <li>To deliver and maintain our website</li>
+                    <li>To send you our newsletter if you have opted in (you can unsubscribe at any time)</li>
+                    <li>To display advertisements through Google AdSense</li>
+                    <li>To analyze website traffic and usage patterns using anonymous, aggregated data</li>
+                    <li>To detect and prevent abuse or technical issues</li>
+                </ul>
+
+                <h2>3. Third-Party Services</h2>
+                <h3>Google AdSense</h3>
+                <p>We use Google AdSense to display advertisements on our website. Google AdSense uses cookies to serve ads based on user visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to our site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</p>
+
+                <h3>Google Analytics</h3>
+                <p>We may use Google Analytics to understand how visitors interact with our website. Google Analytics uses cookies to collect information about how visitors use our site. This data is aggregated and anonymous. You can opt out by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</p>
+
+                <h3>Mailchimp / Email Service Provider</h3>
+                <p>If you subscribe to our newsletter, your email address is stored with our email service provider. We do not sell, rent, or share your email address with any other third party.</p>
+
+                <h2>4. Cookies</h2>
+                <p>Cookies are small text files placed on your device when you visit our website. We use both first-party cookies (set by us) and third-party cookies (set by our service providers like Google). For detailed information on the cookies we use, please see our <a href="#" onclick="closeLegal('privacy'); setTimeout(function(){ openLegal('cookies'); }, 300); return false;">Cookie Policy</a>.</p>
+
+                <h2>5. Data Retention</h2>
+                <p>We retain your personal information only for as long as necessary to fulfill the purposes described in this policy, unless a longer retention period is required or permitted by law. Newsletter subscribers' email addresses are retained until you unsubscribe or request deletion.</p>
+
+                <h2>6. Your Rights</h2>
+                <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+                <ul>
+                    <li>The right to access the personal data we hold about you</li>
+                    <li>The right to request correction of inaccurate data</li>
+                    <li>The right to request deletion of your data</li>
+                    <li>The right to withdraw consent at any time (e.g., by unsubscribing from our newsletter)</li>
+                    <li>The right to opt out of personalized advertising</li>
+                    <li>The right to lodge a complaint with a supervisory authority</li>
+                </ul>
+                <p>To exercise any of these rights, please contact us at privacy@thedailyinsight.com.</p>
+
+                <h2>7. Children's Privacy</h2>
+                <p>Our website is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected information from a child under 13, please contact us and we will promptly delete it.</p>
+
+                <h2>8. Security</h2>
+                <p>We implement reasonable technical and organizational measures to protect your personal information. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+
+                <h2>9. Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new Privacy Policy on this page and updating the "Last updated" date at the top.</p>
+
+                <h2>10. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+                <p>Email: privacy@thedailyinsight.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service -->
+    <div id="modal-terms" class="legal-modal hidden fixed inset-0 z-[100] flex items-start justify-center" role="dialog" aria-modal="true" aria-labelledby="modal-terms-title">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeLegal('terms')"></div>
+        <div class="modal-body relative bg-white rounded-2xl w-full max-w-2xl mx-4 my-8 md:my-16 max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-[#E7E5E4] px-8 py-4 flex items-center justify-between rounded-t-2xl z-10">
+                <h2 id="modal-terms-title" class="font-serif text-xl font-semibold">Terms of Service</h2>
+                <button onclick="closeLegal('terms')" class="p-2 rounded-lg hover:bg-[#F8F5F1] transition-colors" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="legal-content px-8 py-6">
+                <p><strong>Last updated:</strong> January 15, 2025</p>
+
+                <h2>1. Acceptance of Terms</h2>
+                <p>By accessing and using The Daily Insight website (the "Site"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Site. We reserve the right to modify these Terms at any time, and your continued use of the Site after any changes constitutes acceptance of the updated Terms.</p>
+
+                <h2>2. Description of Service</h2>
+                <p>The Daily Insight provides free online articles, blog posts, and a newsletter related to technology, productivity, and modern living. The Site is supported by advertising, including Google AdSense advertisements.</p>
+
+                <h2>3. User Conduct</h2>
+                <p>When using our Site, you agree not to:</p>
+                <ul>
+                    <li>Use the Site for any unlawful purpose or in violation of any applicable laws or regulations</li>
+                    <li>Interfere with or disrupt the Site's operation or servers</li>
+                    <li>Attempt to gain unauthorized access to any portion of the Site or its related systems</li>
+                    <li>Scrape, crawl, or otherwise extract data from the Site without our prior written consent</li>
+                    <li>Reproduce, distribute, or publicly display our content without written permission, except as permitted by applicable copyright law (e.g., sharing links, brief quotations with attribution)</li>
+                    <li>Post or transmit any malicious code, spam, or harmful content</li>
+                    <li>Impersonate any person or entity or misrepresent your affiliation</li>
+                </ul>
+
+                <h2>4. Intellectual Property</h2>
+                <p>All content on the Site — including but not limited to articles, text, graphics, logos, images, and the overall design — is the property of The Daily Insight or its content licensors and is protected by copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, modify, or create derivative works from our content without our prior written consent.</p>
+                <p>You may share links to our articles and quote brief excerpts with proper attribution and a link back to the original article.</p>
+
+                <h2>5. Advertising</h2>
+                <p>The Site displays third-party advertisements through Google AdSense. These advertisements are clearly distinguishable from editorial content. We do not control the content of third-party advertisements and are not responsible for the products, services, or claims made by advertisers. Your interaction with advertisers is solely between you and the advertiser.</p>
+                <p>For more information about how ads are served and your choices regarding personalized advertising, please see our <a href="#" onclick="closeLegal('terms'); setTimeout(function(){ openLegal('adsense'); }, 300); return false;">AdSense Disclosure</a>.</p>
+
+                <h2>6. Disclaimer of Warranties</h2>
+                <p>THE SITE AND ITS CONTENT ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SITE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS.</p>
+
+                <h2>7. Limitation of Liability</h2>
+                <p>TO THE FULLEST EXTENT PERMITTED BY LAW, THE DAILY INSIGHT AND ITS OPERATORS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES RESULTING FROM YOUR USE OF THE SITE.</p>
+
+                <h2>8. External Links</h2>
+                <p>The Site may contain links to third-party websites or resources. We are not responsible for the availability, accuracy, or content of external sites. Inclusion of a link does not imply endorsement by The Daily Insight.</p>
+
+                <h2>9. Indemnification</h2>
+                <p>You agree to indemnify and hold harmless The Daily Insight and its operators from any claims, damages, losses, or expenses (including reasonable attorneys' fees) arising from your use of the Site or violation of these Terms.</p>
+
+                <h2>10. Governing Law</h2>
+                <p>These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of law provisions. Any disputes arising under these Terms shall be resolved in the appropriate courts located in the United States.</p>
+
+                <h2>11. Contact</h2>
+                <p>If you have questions about these Terms, please contact us at: legal@thedailyinsight.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Policy -->
+    <div id="modal-cookies" class="legal-modal hidden fixed inset-0 z-[100] flex items-start justify-center" role="dialog" aria-modal="true" aria-labelledby="modal-cookies-title">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeLegal('cookies')"></div>
+        <div class="modal-body relative bg-white rounded-2xl w-full max-w-2xl mx-4 my-8 md:my-16 max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-[#E7E5E4] px-8 py-4 flex items-center justify-between rounded-t-2xl z-10">
+                <h2 id="modal-cookies-title" class="font-serif text-xl font-semibold">Cookie Policy</h2>
+                <button onclick="closeLegal('cookies')" class="p-2 rounded-lg hover:bg-[#F8F5F1] transition-colors" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="legal-content px-8 py-6">
+                <p><strong>Last updated:</strong> January 15, 2025</p>
+
+                <h2>1. What Are Cookies?</h2>
+                <p>Cookies are small text files that are placed on your computer, smartphone, or other device when you visit a website. They are widely used to make websites work more efficiently, provide a better browsing experience, and supply information to the owners of the site.</p>
+
+                <h2>2. How We Use Cookies</h2>
+                <p>We use cookies for the following purposes:</p>
+                <ul>
+                    <li><strong>Essential cookies:</strong> These are necessary for the basic functionality of the Site, such as remembering your newsletter subscription preferences or whether you've dismissed a notice.</li>
+                    <li><strong>Analytics cookies:</strong> These help us understand how visitors interact with our Site by collecting anonymous, aggregated data about pages visited, time spent on pages, and navigation paths. We use Google Analytics for this purpose.</li>
+                    <li><strong>Advertising cookies:</strong> These are used by Google AdSense and its partners to deliver personalized advertisements based on your browsing history. These cookies enable advertisers to display ads that are relevant to you.</li>
+                </ul>
+
+                <h2>3. Third-Party Cookies</h2>
+                <p>In addition to our own cookies, we may use cookies set by third-party services that operate on our Site:</p>
+
+                <h3>Google AdSense Cookies</h3>
+                <ul>
+                    <li><strong>__gads</strong> — Used to register what ads have been displayed to the user</li>
+                    <li><strong>__gpi</strong> — Used to distinguish users for Google AdSense</li>
+                    <li><strong>IDE</strong> — Used by Google DoubleClick to register and report the website user's actions after viewing or clicking an ad</li>
+                    <li><strong>NID</strong> — Stores a unique ID for the Google account used to sign in to the site</li>
+                </ul>
+
+                <h3>Google Analytics Cookies</h3>
+                <ul>
+                    <li><strong>_ga</strong> — Used to distinguish individual users</li>
+                    <li><strong>_ga_*</strong> — Used to maintain session state</li>
+                    <li><strong>_gid</strong> — Used to distinguish individual users (shorter duration)</li>
+                    <li><strong>_gat</strong> — Used to throttle the request rate</li>
+                </ul>
+
+                <h2>4. Managing Cookies</h2>
+                <p>You have several options for managing cookies:</p>
+                <ul>
+                    <li><strong>Browser settings:</strong> Most browsers allow you to refuse or accept cookies, delete existing cookies, or set preferences for certain websites. You can find instructions for your specific browser in its help documentation.</li>
+                    <li><strong>Google Ads Settings:</strong> You can opt out of personalized Google ads by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+                    <li><strong>Google Analytics Opt-out:</strong> You can opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</li>
+                    <li><strong>Network Advertising Initiative:</strong> You can opt out of personalized advertising from participating companies through the <a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener noreferrer">NAI Opt-out Tool</a>.</li>
+                </ul>
+
+                <h2>5. What Happens If You Disable Cookies?</h2>
+                <p>If you choose to disable cookies, some features of the Site may not function properly. You will still be able to read our articles, but certain personalization features may be unavailable. Disabling advertising cookies will not remove ads from the Site — it will simply mean the ads you see are not personalized based on your browsing activity.</p>
+
+                <h2>6. Changes to This Cookie Policy</h2>
+                <p>We may update this Cookie Policy from time to time to reflect changes in technology, legislation, or our data practices. Any changes will be posted on this page with an updated "Last updated" date.</p>
+
+                <h2>7. Contact</h2>
+                <p>If you have questions about our use of cookies, please contact us at: privacy@thedailyinsight.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- AdSense Disclosure -->
+    <div id="modal-adsense" class="legal-modal hidden fixed inset-0 z-[100] flex items-start justify-center" role="dialog" aria-modal="true" aria-labelledby="modal-adsense-title">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeLegal('adsense')"></div>
+        <div class="modal-body relative bg-white rounded-2xl w-full max-w-2xl mx-4 my-8 md:my-16 max-h-[85vh] overflow-y-auto shadow-2xl">
+            <div class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-[#E7E5E4] px-8 py-4 flex items-center justify-between rounded-t-2xl z-10">
+                <h2 id="modal-adsense-title" class="font-serif text-xl font-semibold">AdSense Disclosure</h2>
+                <button onclick="closeLegal('adsense')" class="p-2 rounded-lg hover:bg-[#F8F5F1] transition-colors" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="legal-content px-8 py-6">
+                <p><strong>Last updated:</strong> January 15, 2025</p>
+
+                <h2>Advertising Disclosure</h2>
+                <p>The Daily Insight is a free website supported by advertising revenue. We participate in the Google AdSense program, which displays advertisements on our website. This disclosure explains how advertising works on our Site and how it affects your experience.</p>
+
+                <h2>How Advertising Works on Our Site</h2>
+                <p>We use Google AdSense to display advertisements on various pages of our website. Google AdSense is an advertising service provided by Google, Inc. ("Google"). When you visit our Site, Google may use cookies and web beacons to serve advertisements based on your prior visits to our Site and other websites on the Internet.</p>
+
+                <h2>Personalized vs. Non-Personalized Ads</h2>
+                <p>By default, Google AdSense serves <strong>personalized advertisements</strong>, which means ads are tailored to your interests based on your browsing activity across websites that use Google's advertising services. Personalized ads are determined by:</p>
+                <ul>
+                    <li>Your current and past visits to websites that use Google advertising</li>
+                    <li>The types of content you view</li>
+                    <li>Your general geographic location (country or city level)</li>
+                    <li>Your device type (e.g., mobile, desktop)</li>
+                </ul>
+                <p>You can opt out of personalized advertising and instead receive non-personalized ads. Non-personalized ads are not targeted based on your browsing history, though they may still be based on contextual factors like the content of the page you're viewing and your general location.</p>
+
+                <h2>How to Opt Out of Personalized Advertising</h2>
+                <p>You have several options to control the ads you see:</p>
+                <ul>
+                    <li><strong>Google Ads Settings:</strong> Visit <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> to manage your ad personalization preferences across Google services.</li>
+                    <li><strong>Ad Choices:</strong> Click the "Ad Choices" or "X" icon that appears on some personalized ads to learn more about why you're seeing that ad and opt out.</li>
+                    <li><strong>Network Advertising Initiative:</strong> Visit <a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener noreferrer">optout.networkadvertising.org</a> to opt out of personalized advertising from NAI member companies.</li>
+                    <li><strong>European Interactive Digital Advertising Alliance:</strong> If you're in the EU/EEA, visit <a href="https://www.youronlinechoices.eu/" target="_blank" rel="noopener noreferrer">youronlinechoices.eu</a>.</li>
+                    <li><strong>Cookie settings in your browser:</strong> You can block or delete advertising cookies through your browser settings. See our <a href="#" onclick="closeLegal('adsense'); setTimeout(function(){ openLegal('cookies'); }, 300); return false;">Cookie Policy</a> for more details.</li>
+                </ul>
+
+                <h2>Editorial Independence</h2>
+                <p>Our editorial content is completely independent from our advertising. Advertisers do not influence, review, or approve our articles before publication. The presence of an advertisement on a particular page does not constitute an endorsement of the advertised product or service by The Daily Insight. We do not write articles to promote specific advertisers or their products.</p>
+
+                <h2>Sponsored Content</h2>
+                <p>Currently, The Daily Insight does not publish sponsored content or paid articles. If we ever introduce sponsored content in the future, it will be clearly and prominently labeled as "Sponsored" or "Paid Partnership" at the top of the article, in compliance with FTC guidelines and applicable regulations.</p>
+
+                <h2>Affiliate Links</h2>
+                <p>The Daily Insight does not currently use affiliate links. If this changes in the future, any affiliate links will be clearly disclosed within the relevant article, and we will update this disclosure accordingly.</p>
+
+                <h2>Third-Party Ad Content</h2>
+                <p>While we strive to ensure that advertisements displayed on our Site are appropriate, we do not control the content of third-party advertisements. Advertisements may link to external websites that are not operated or controlled by The Daily Insight. We are not responsible for the content, accuracy, or practices of these third-party sites. Your interactions with advertisers are solely between you and the advertiser.</p>
+                <p>If you encounter an advertisement that you believe is misleading, inappropriate, or malicious, please contact us at ads@thedailyinsight.com so we can review it.</p>
+
+                <h2>Children and Advertising</h2>
+                <p>Google AdSense is not intended for use on websites directed at children under 13. Our Site is not directed at children, and we do not knowingly serve personalized ads to users under 13. If you believe a child under 13 has provided personal information to us or to Google through our Site, please contact us and we will take appropriate action.</p>
+
+                <h2>Changes to This Disclosure</h2>
+                <p>We may update this AdSense Disclosure from time to time to reflect changes in our advertising practices or applicable regulations. Changes will be posted on this page with an updated "Last updated" date.</p>
+
+                <h2>Compliance with Regulations</h2>
+                <p>This disclosure is provided in compliance with:</p>
+                <ul>
+                    <li>Google AdSense Program Policies</li>
+                    <li>Federal Trade Commission (FTC) Guidelines on Endorsements and Testimonials</li>
+                    <li>General Data Protection Regulation (GDPR) for EU/EEA visitors</li>
+                    <li>California Consumer Privacy Act (CCPA) for California residents</li>
+                    <li>Other applicable privacy and advertising regulations</li>
+                </ul>
+
+                <h2>Contact</h2>
+                <p>If you have questions or concerns about advertising on our Site, please contact us at: ads@thedailyinsight.com</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', !isOpen);
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Legal modals
+        function openLegal(id) {
+            const modal = document.getElementById('modal-' + id);
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeLegal(id) {
+            const modal = document.getElementById('modal-' + id);
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.legal-modal:not(.hidden)').forEach(modal => {
+                    const id = modal.id.replace('modal-', '');
+                    closeLegal(id);
+                });
+            }
+        });
+
+        // Newsletter
+        function handleNewsletter(e) {
+            e.preventDefault();
+            const form = document.getElementById('newsletter-form');
+            const success = document.getElementById('newsletter-success');
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+            success.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        // Back to top
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) {
+                backToTop.classList.remove('opacity-0', 'pointer-events-none');
+                backToTop.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                backToTop.classList.add('opacity-0', 'pointer-events-none');
+                backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+            }
+        });
+    </script>
+</body>
+</html>
